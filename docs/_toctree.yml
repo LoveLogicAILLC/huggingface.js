@@ -1,5 +1,7 @@
 - local: index
   title: 🤗 Hugging Face JS Libraries
+- local: getting-started
+  title: Get started
 - title: "@huggingface/inference"
   isExpanded: true
   sections:
