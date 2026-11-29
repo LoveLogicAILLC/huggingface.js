@@ -284,21 +284,6 @@ await hf.zeroShotClassification({
 })
 ```
 
-### Conversational
-
-This task corresponds to any chatbot-like structure. Models tend to have shorter max_length, so please check with caution when using a given model if you need long-range dependency or not.
-
-```typescript
-await hf.conversational({
-  model: 'microsoft/DialoGPT-large',
-  inputs: {
-    past_user_inputs: ['Which movie is the best ?'],
-    generated_responses: ['It is Die Hard for sure.'],
-    text: 'Can you explain why ?'
-  }
-})
-```
-
 ### Sentence Similarity
 
 Calculate the semantic similarity between one text and a list of other sentences.
